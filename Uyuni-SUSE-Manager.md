@@ -1,1 +1,44 @@
-TBD
+## Maintained versions
+
+Uyuni:
+
+- https://build.opensuse.org/package/show/systemsmanagement:Uyuni:Master/cobbler
+- https://build.opensuse.org/package/show/systemsmanagement:Uyuni:Stable/cobbler
+
+SUMA (requires SUSE VPN access):
+
+- https://build.suse.de/package/show/Devel:Galaxy:Manager:Head/cobbler
+- https://build.suse.de/package/show/Devel:Galaxy:Manager:4.3/cobbler
+- https://build.suse.de/package/show/Devel:Galaxy:Manager:4.2/cobbler
+
+## Conventions
+
+Branches:
+
+- `uyuni/master`
+- `uyuni/stable`
+- `suma/head`
+- `suma/4.3`
+- `suma/4.2`
+
+## Workflow
+
+1. `git clone git@github.com:openSUSE/cobbler.git`
+2. `cd cobbler`
+3. `git checkout <version>`
+4. `git checkout --track origin/backport/<name>`
+5. Backport patch onto one of the branch names listed in [Conventions](#Conventions)
+6. `git push`
+7. Open PR on GitHub
+8. Merge once the CI is green.
+9. Switch on your local machine to your OBS/IBS environment
+10. `osc bco <project>/cobbler
+11. `cd <osc working directory>`
+12. `osc service disabledrun` to update the package
+13. `osc ci`
+14. `osc sr`
+15. Cleanup your environment as needed.
+
+## Embargoed Security Workflow
+
+Since the packages are not allowed to be pushed even to the IBS, the workflow only differs in a way that everything has to be ready on the day of the embargo lift. All other steps can follow the same procedure.
