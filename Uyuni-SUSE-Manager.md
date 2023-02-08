@@ -21,6 +21,11 @@ Branches:
 - `suma/4.3`
 - `suma/4.2`
 
+open Build Service instances:
+
+- OBS: <https://build.opensuse.org/>
+- IBS: <https://build.suse.de/>
+
 ## Workflow
 
 1. `git clone git@github.com:openSUSE/cobbler.git`
