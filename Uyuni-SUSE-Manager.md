@@ -32,12 +32,12 @@ Branches:
 7. Open PR on GitHub
 8. Merge once the CI is green.
 9. Switch on your local machine to your OBS/IBS environment
-10. `osc bco <project>/cobbler
+10. `osc bco <project>/cobbler`
 11. `cd <osc working directory>`
 12. `osc service disabledrun` to update the package
 13. `osc ci`
 14. `osc sr`
-15. Cleanup your environment as needed.
+15. Clean up your environment as needed.
 
 ## Embargoed Security Workflow
 
