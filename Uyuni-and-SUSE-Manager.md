@@ -17,9 +17,9 @@ Branches:
 
 - `uyuni/master`
 - `uyuni/stable`
-- `suma/head`
-- `suma/4.3`
-- `suma/4.2`
+- [`suma/head`](https://github.com/openSUSE/cobbler/tree/suma/head)
+- [`suma/4.3`](https://github.com/openSUSE/cobbler/tree/suma/4.3)
+- [`suma/4.2`](https://github.com/openSUSE/cobbler/tree/suma/4.2)
 
 open Build Service instances:
 
