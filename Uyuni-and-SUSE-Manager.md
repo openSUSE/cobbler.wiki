@@ -15,8 +15,8 @@ SUMA (requires SUSE VPN access):
 
 Branches:
 
-- `uyuni/master`
-- `uyuni/stable`
+- [`uyuni/master`](https://github.com/openSUSE/cobbler/tree/uyuni/master)
+- [`uyuni/stable`](https://github.com/openSUSE/cobbler/tree/uyuni/stable)
 - [`suma/head`](https://github.com/openSUSE/cobbler/tree/suma/head)
 - [`suma/4.3`](https://github.com/openSUSE/cobbler/tree/suma/4.3)
 - [`suma/4.2`](https://github.com/openSUSE/cobbler/tree/suma/4.2)
