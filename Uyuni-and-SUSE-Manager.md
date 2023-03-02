@@ -28,6 +28,8 @@ open Build Service instances:
 
 ## Workflow
 
+> The changelog of the RPM package shall remain in the OBS and should be maintained there.
+
 1. `git clone git@github.com:openSUSE/cobbler.git`
 2. `cd cobbler`
 3. `git checkout <version>`
