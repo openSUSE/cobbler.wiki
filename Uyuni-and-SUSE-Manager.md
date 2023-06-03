@@ -42,9 +42,10 @@ open Build Service instances:
 10. `osc bco <project>/cobbler`
 11. `cd <osc working directory>`
 12. `osc service disabledrun` to update the package
-13. `osc ci`
-14. `osc sr`
-15. Clean up your environment as needed.
+13. `osc vc cobbler.changes` to write a changelog entry
+14. `osc ci`
+15. `osc sr`
+16. Clean up your environment as needed.
 
 ## Embargoed Security Workflow
 
