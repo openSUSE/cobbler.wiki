@@ -3,6 +3,9 @@
 Uyuni:
 
 - https://build.opensuse.org/package/show/systemsmanagement:Uyuni:Master/cobbler
+
+Release engineers promote changes from `Master` to:
+
 - https://build.opensuse.org/package/show/systemsmanagement:Uyuni:Stable/cobbler
 
 SUMA (requires SUSE VPN access):
