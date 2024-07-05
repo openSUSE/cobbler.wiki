@@ -1,3 +1,5 @@
+> Please don't forget to upstream any non-Uyuni and non-SUMA specific changes!
+
 ## Maintained versions
 
 Uyuni:
