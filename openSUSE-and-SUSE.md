@@ -27,6 +27,8 @@ IBS: <https://build.suse.de/>
 
 ## Workflow
 
+The openSUSE Cobber package is mainly maintained by [@SchoolGuy](https://github.com/SchoolGuy)
+
 TBD
 
 ## Embargoed Security Workflow
