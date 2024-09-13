@@ -27,7 +27,11 @@ Branches:
 open Build Service instances:
 
 - OBS: <https://build.opensuse.org/>
+  - systemsmanagement:Uyuni:Master/cobbler
+  - systemsmanagement:Uyuni:Stable/cobbler
 - IBS: <https://build.suse.de/>
+  - Devel:Galaxy:Manager:4.3/cobbler
+  - Devel:Galaxy:Manager:Head/cobbler
 
 ## Workflow
 
