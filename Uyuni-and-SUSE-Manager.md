@@ -27,10 +27,11 @@ Branches:
 open Build Service instances:
 
 - OBS: <https://build.opensuse.org/>
-  - systemsmanagement:Uyuni:Stable/cobbler (Note: systemsmanagement:Uyuni:Master/cobbler is for releng only, no need to submit SRs there)
+  - `systemsmanagement:Uyuni:Stable/cobbler` (Note: `systemsmanagement:Uyuni:Master/cobbler` is for releng only, no need to submit SRs there)
 - IBS: <https://build.suse.de/>
-  - Devel:Galaxy:Manager:4.3/cobbler
-  - Devel:Galaxy:Manager:Head/cobbler
+  - `Devel:Galaxy:Manager:4.3/cobbler` (until supported)
+  - `Devel:Galaxy:Manager:5.0/cobbler`
+  - `Devel:Galaxy:Manager:Head/cobbler`
 
 ## Workflow
 
