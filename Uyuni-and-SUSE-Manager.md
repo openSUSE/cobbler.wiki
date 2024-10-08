@@ -20,7 +20,6 @@ SUMA (requires SUSE VPN access):
 Branches:
 
 - [`uyuni/master`](https://github.com/openSUSE/cobbler/tree/uyuni/master)
-- [`uyuni/stable`](https://github.com/openSUSE/cobbler/tree/uyuni/stable)
 - [`suma/head`](https://github.com/openSUSE/cobbler/tree/suma/head)
 - [`suma/4.3`](https://github.com/openSUSE/cobbler/tree/suma/4.3)
 
@@ -32,6 +31,8 @@ open Build Service instances:
   - `Devel:Galaxy:Manager:4.3/cobbler` (until supported)
   - `Devel:Galaxy:Manager:5.0/cobbler`
   - `Devel:Galaxy:Manager:Head/cobbler`
+
+If you need to modify cobbler 2.6.6 version (for RES7/SLE12, part of traditional stack maintenance in 4.3) also update `Devel:Galaxy:Manager:4.3:SLE12-SUSE-Manager-Tools/cobbler`.
 
 ## Workflow
 
