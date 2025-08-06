@@ -28,12 +28,16 @@ open Build Service instances:
 - OBS: <https://build.opensuse.org/>
   - `systemsmanagement:Uyuni:Master/cobbler` (Note: `systemsmanagement:Uyuni:Stable/cobbler` is for releng only, no need to submit SRs there)
 - IBS: <https://build.suse.de/>
-  - `Devel:Galaxy:Manager:4.3/cobbler` (until supported - LTS mode)
-  - `Devel:Galaxy:Manager:5.0/cobbler`
+  - `Devel:Galaxy:Manager:4.3/cobbler` (see the note below about LTS and 4.3 submissions)
   - `Devel:Galaxy:Manager:Head/cobbler`
 
+`D:G:M:Head/cobbler` then automatically forwards submissions to:
+- `Devel:Galaxy:Manager:5.0/cobbler`
+- `Devel:Galaxy:Manager:5.1/cobbler`
+
+
 #### SUSE Manager 4.3 LTS
-NOTE: Since SUSE Manager 4.3 enters LTS period in June 2025, we only introduce fixes for L3 cases reported for SUSE Manager 4.3. No any new feature neither bug fixes affecting different product versions.
+NOTE: Since SUSE Manager 4.3 enters LTS period in June 2025, we only introduce fixes for L3 cases reported for SUSE Manager 4.3. We do not backport new features nor bug fixes affecting different product versions.
 
 If you need to modify cobbler 2.6.6 version (for RES7/SLE12, part of traditional stack maintenance in 4.3) also update `Devel:Galaxy:Manager:4.3:SLE12-SUSE-Manager-Tools/cobbler`.
 
