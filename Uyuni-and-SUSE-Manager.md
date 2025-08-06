@@ -13,6 +13,10 @@ Release engineers promote changes from `Master` to:
 SUMA (requires SUSE VPN access):
 
 - https://build.suse.de/package/show/Devel:Galaxy:Manager:Head/cobbler
+- https://build.suse.de/package/show/Devel:Galaxy:Manager:5.0/cobbler (auto-forwarded from Head)
+- https://build.suse.de/package/show/Devel:Galaxy:Manager:5.1/cobbler (auto-forwarded from Head)
+
+LTS version:
 - https://build.suse.de/package/show/Devel:Galaxy:Manager:4.3/cobbler
 
 ## Conventions
@@ -23,7 +27,7 @@ Branches:
 - [`suma/head`](https://github.com/openSUSE/cobbler/tree/suma/head)
 - [`suma/4.3`](https://github.com/openSUSE/cobbler/tree/suma/4.3) (LTS - only reactive support)
 
-open Build Service instances:
+Open Build Service instances:
 
 - OBS: <https://build.opensuse.org/>
   - `systemsmanagement:Uyuni:Master/cobbler` (Note: `systemsmanagement:Uyuni:Stable/cobbler` is for releng only, no need to submit SRs there)
