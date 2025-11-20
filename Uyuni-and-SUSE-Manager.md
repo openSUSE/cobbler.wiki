@@ -24,7 +24,8 @@ LTS version:
 Branches:
 
 - [`uyuni/master`](https://github.com/openSUSE/cobbler/tree/uyuni/master)
-- [`suma/head`](https://github.com/openSUSE/cobbler/tree/suma/head)
+- [`mlm/head`](https://github.com/openSUSE/cobbler/tree/mlm/head) (for MLM Head)
+- [`suma/head`](https://github.com/openSUSE/cobbler/tree/suma/head) (for SUMA 5.0 and MLM 5.1)
 - [`suma/4.3`](https://github.com/openSUSE/cobbler/tree/suma/4.3) (LTS - only reactive support)
 
 Open Build Service instances:
