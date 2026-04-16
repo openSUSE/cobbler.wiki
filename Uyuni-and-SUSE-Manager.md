@@ -12,9 +12,9 @@ Release engineers promote changes from `Master` to:
 
 SUMA (requires SUSE VPN access):
 
-- https://build.suse.de/package/show/Devel:Galaxy:Manager:Head/cobbler
-- https://build.suse.de/package/show/Devel:Galaxy:Manager:5.0/cobbler (auto-forwarded from Head)
-- https://build.suse.de/package/show/Devel:Galaxy:Manager:5.1/cobbler (auto-forwarded from Head)
+- https://build.suse.de/package/show/Devel:Galaxy:Manager:5.1/cobbler
+- ~https://build.suse.de/package/show/Devel:Galaxy:Manager:Head/cobbler~
+- https://build.suse.de/package/show/Devel:Galaxy:Manager:5.0/cobbler (auto-forwarded from 5.1)
 
 LTS version:
 - https://build.suse.de/package/show/Devel:Galaxy:Manager:4.3/cobbler
